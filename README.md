@@ -1,6 +1,6 @@
 # Physics-Guided Calibrated Localization of Methane Sources
 
-Presented @ IEEE MIT URTC 2026.
+Research done @ BU RISE 2026. Presented @ IEEE MIT URTC 2026.
 
 Neural networks locate a methane leak from sensor-mast readings and
 return a region that contains the true source 90% of the time. Adding
